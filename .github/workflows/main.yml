@@ -1,0 +1,26 @@
+name: Edicion diaria Expediente IA
+on:
+  schedule:
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generar la edición de hoy
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/actualizar.mjs
+      - name: Guardar la edición en el repositorio
+        run: |
+          git config user.name "Expediente IA"
+          git config user.email "bot@expediente-ia.local"
+          git add noticias.json
+          git diff --cached --quiet || git commit -m "Edición diaria automática"
+          git push
