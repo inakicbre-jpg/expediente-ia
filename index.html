@@ -1,42 +1,57 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EXPEDIENTE IA — Lo que la IA hace mientras duermes</title>
-<meta name="description" content="Noticias diarias de inteligencia artificial con el ángulo que nadie te cuenta. Hechos separados de teorías.">
+<title>EXPEDIENTE IA — Diario de inteligencia artificial</title>
+<meta name="description" content="Noticias diarias de inteligencia artificial. El hecho confirmado y la teoría, separados y etiquetados.">
 <style>
-:root{--fondo:#07090d;--panel:#10151d;--neon:#39ff9c;--rojo:#ff3860;--texto:#e8f0e9;--suave:#93a89b}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:radial-gradient(900px 500px at 50% -10%,#123524,var(--fondo));color:var(--texto);line-height:1.55}
-header{text-align:center;padding:44px 18px 20px}
-.sello{display:inline-block;border:2px solid var(--rojo);color:var(--rojo);padding:4px 12px;border-radius:6px;transform:rotate(-3deg);font-weight:800;letter-spacing:2px}
-h1{font-size:clamp(2.4rem,8vw,4.5rem);margin:14px 0 4px;letter-spacing:-1px}h1 span{color:var(--neon);text-shadow:0 0 24px rgba(57,255,156,.55)}
-.lema{color:var(--suave);font-size:1.12rem;max-width:640px;margin:auto}
-main{max-width:900px;margin:auto;padding:18px}
-.fecha{text-align:center;color:var(--neon);font-weight:700;letter-spacing:1px}
-.tarjeta{background:var(--panel);border:1px solid #1e2b22;border-radius:18px;padding:22px;margin:18px 0;box-shadow:0 8px 30px rgba(0,0,0,.35)}
-.tarjeta h2{font-size:1.55rem;line-height:1.2;margin:8px 0}
-.etiqueta{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;padding:4px 10px;border-radius:999px}
-.hecho{background:#123524;color:var(--neon)}.teoria{background:#3a1020;color:#ff8fab}
-.bloque{border-left:4px solid var(--neon);padding:6px 14px;margin:14px 0}.bloque.teoria-b{border-color:var(--rojo)}
-a{color:var(--neon)} .fuente{color:var(--suave);font-size:.92rem}
-footer{text-align:center;color:var(--suave);padding:30px 16px;font-size:.92rem}
+:root{--papel:#f4f1e8;--tinta:#16130e;--rojo:#b3202c;--gris:#6b6558;--linea:#d8d2c2}
+*{box-sizing:border-box}body{margin:0;background:var(--papel);color:var(--tinta);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+header{max-width:980px;margin:auto;padding:34px 20px 0;text-align:center}
+.cinta{display:flex;justify-content:space-between;border-top:3px double var(--tinta);border-bottom:1px solid var(--tinta);padding:6px 2px;font-family:Arial,sans-serif;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;color:var(--gris)}
+h1{font-size:clamp(2.6rem,9vw,5rem);margin:16px 0 2px;letter-spacing:-1px;font-weight:900}
+h1 span{color:var(--rojo)}
+.lema{font-style:italic;color:var(--gris);margin:0 auto 14px;max-width:620px}
+.fecha{border-top:1px solid var(--tinta);border-bottom:3px double var(--tinta);padding:7px;font-family:Arial,sans-serif;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+main{max-width:980px;margin:auto;padding:10px 20px 30px}
+article{padding:28px 0;border-bottom:1px solid var(--linea);position:relative}
+article:first-child h2{font-size:clamp(1.9rem,5vw,2.7rem)}
+.num{font-family:Arial,sans-serif;font-size:.78rem;letter-spacing:2px;color:var(--rojo);font-weight:700}
+h2{font-size:1.65rem;line-height:1.18;margin:6px 0 14px}
+figure{margin:0 0 16px}figure img{width:100%;max-height:460px;object-fit:cover;display:block;filter:sepia(.18) contrast(1.03)}
+figcaption{font-family:Arial,sans-serif;font-size:.78rem;color:var(--gris);padding-top:5px}
+.columnas{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:700px){.columnas{grid-template-columns:1fr}}
+h3{font-family:Arial,sans-serif;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;margin:0 0 6px}
+.hecho h3{color:#245c2e}.teoria{border-left:3px solid var(--rojo);padding-left:16px}.teoria h3{color:var(--rojo)}
+p{margin:0 0 10px}.importancia{font-style:italic;color:#3d382e}
+.fuente{font-family:Arial,sans-serif;font-size:.85rem;color:var(--gris)}
+a{color:var(--rojo)}
+.sello{position:absolute;top:24px;right:0;border:2px solid var(--rojo);color:var(--rojo);font-family:Arial,sans-serif;font-weight:800;font-size:.72rem;letter-spacing:2px;padding:3px 9px;transform:rotate(4deg);opacity:.75}
+footer{max-width:980px;margin:auto;padding:22px 20px 40px;text-align:center;color:var(--gris);font-size:.9rem;border-top:3px double var(--tinta)}
 </style></head><body>
-<header><div class="sello">DESCLASIFICADO</div>
+<header>
+<div class="cinta"><span>Diario automático</span><span>Hechos y teorías, separados</span><span>Edición diaria</span></div>
 <h1>EXPEDIENTE <span>IA</span></h1>
-<p class="lema">Cada día, lo que la inteligencia artificial ha hecho mientras dormías. El hecho confirmado y la teoría que nadie se atreve a decir, separados y etiquetados.</p></header>
-<main><p class="fecha" id="fecha">Cargando edición...</p><section id="noticias"></section></main>
-<footer>EXPEDIENTE IA · Actualizado automáticamente cada mañana con ayuda de IA.<br>
-Las teorías son especulación entretenida, no hechos. Comprueba siempre la fuente original.</footer>
+<p class="lema">Lo que la inteligencia artificial ha hecho mientras dormías, y la pregunta que nadie se atreve a hacer en voz alta.</p>
+<p class="fecha" id="fecha">Preparando la edición...</p>
+</header>
+<main id="noticias"></main>
+<footer>EXPEDIENTE IA se redacta cada mañana con ayuda de inteligencia artificial a partir de fuentes públicas.<br>
+Las teorías son especulación, no hechos. Comprueba siempre la fuente original.</footer>
 <script>
 fetch('noticias.json?t='+Date.now()).then(r=>r.json()).then(d=>{
-  document.getElementById('fecha').textContent='EDICIÓN DEL '+d.fecha+' · '+d.noticias.length+' EXPEDIENTES';
-  document.getElementById('noticias').innerHTML=d.noticias.map(n=>`
-   <article class="tarjeta">
-     <span class="etiqueta hecho">HECHO CONFIRMADO</span>
+  document.getElementById('fecha').textContent=d.fecha+' · '+d.noticias.length+' expedientes';
+  document.getElementById('noticias').innerHTML=d.noticias.map((n,i)=>`
+   <article>
+     <div class="sello">Desclasificado</div>
+     <div class="num">EXPEDIENTE Nº ${i+1}</div>
      <h2>${n.titular}</h2>
-     <div class="bloque"><strong>Lo que ha pasado:</strong> ${n.hecho}</div>
-     <div class="bloque teoria-b"><span class="etiqueta teoria">LA TEORÍA</span>
-       <p>${n.teoria}</p></div>
-     <p><strong>Por qué debería importarte:</strong> ${n.importancia}</p>
-     <p class="fuente">Fuente: <a href="${n.url}" target="_blank" rel="noopener">${n.fuente}</a></p>
+     ${n.imagen?`<figure><img src="${n.imagen}" alt="" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Fotografía: ${n.fuente}</figcaption></figure>`:''}
+     <div class="columnas">
+       <div class="hecho"><h3>El hecho confirmado</h3><p>${n.hecho}</p>
+       <p class="importancia">${n.importancia}</p></div>
+       <div class="teoria"><h3>La teoría</h3><p>${n.teoria}</p></div>
+     </div>
+     <p class="fuente">Fuente original: <a href="${n.url}" target="_blank" rel="noopener">${n.fuente}</a></p>
    </article>`).join('');
 }).catch(()=>{document.getElementById('fecha').textContent='La edición de hoy se está preparando.';});
 </script></body></html>
