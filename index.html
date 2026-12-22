@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EXPEDIENTE IA — Lo que la IA hace mientras duermes</title>
+<meta name="description" content="Noticias diarias de inteligencia artificial con el ángulo que nadie te cuenta. Hechos separados de teorías.">
+<style>
+:root{--fondo:#07090d;--panel:#10151d;--neon:#39ff9c;--rojo:#ff3860;--texto:#e8f0e9;--suave:#93a89b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:radial-gradient(900px 500px at 50% -10%,#123524,var(--fondo));color:var(--texto);line-height:1.55}
+header{text-align:center;padding:44px 18px 20px}
+.sello{display:inline-block;border:2px solid var(--rojo);color:var(--rojo);padding:4px 12px;border-radius:6px;transform:rotate(-3deg);font-weight:800;letter-spacing:2px}
+h1{font-size:clamp(2.4rem,8vw,4.5rem);margin:14px 0 4px;letter-spacing:-1px}h1 span{color:var(--neon);text-shadow:0 0 24px rgba(57,255,156,.55)}
+.lema{color:var(--suave);font-size:1.12rem;max-width:640px;margin:auto}
+main{max-width:900px;margin:auto;padding:18px}
+.fecha{text-align:center;color:var(--neon);font-weight:700;letter-spacing:1px}
+.tarjeta{background:var(--panel);border:1px solid #1e2b22;border-radius:18px;padding:22px;margin:18px 0;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.tarjeta h2{font-size:1.55rem;line-height:1.2;margin:8px 0}
+.etiqueta{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;padding:4px 10px;border-radius:999px}
+.hecho{background:#123524;color:var(--neon)}.teoria{background:#3a1020;color:#ff8fab}
+.bloque{border-left:4px solid var(--neon);padding:6px 14px;margin:14px 0}.bloque.teoria-b{border-color:var(--rojo)}
+a{color:var(--neon)} .fuente{color:var(--suave);font-size:.92rem}
+footer{text-align:center;color:var(--suave);padding:30px 16px;font-size:.92rem}
+</style></head><body>
+<header><div class="sello">DESCLASIFICADO</div>
+<h1>EXPEDIENTE <span>IA</span></h1>
+<p class="lema">Cada día, lo que la inteligencia artificial ha hecho mientras dormías. El hecho confirmado y la teoría que nadie se atreve a decir, separados y etiquetados.</p></header>
+<main><p class="fecha" id="fecha">Cargando edición...</p><section id="noticias"></section></main>
+<footer>EXPEDIENTE IA · Actualizado automáticamente cada mañana con ayuda de IA.<br>
+Las teorías son especulación entretenida, no hechos. Comprueba siempre la fuente original.</footer>
+<script>
+fetch('noticias.json?t='+Date.now()).then(r=>r.json()).then(d=>{
+  document.getElementById('fecha').textContent='EDICIÓN DEL '+d.fecha+' · '+d.noticias.length+' EXPEDIENTES';
+  document.getElementById('noticias').innerHTML=d.noticias.map(n=>`
+   <article class="tarjeta">
+     <span class="etiqueta hecho">HECHO CONFIRMADO</span>
+     <h2>${n.titular}</h2>
+     <div class="bloque"><strong>Lo que ha pasado:</strong> ${n.hecho}</div>
+     <div class="bloque teoria-b"><span class="etiqueta teoria">LA TEORÍA</span>
+       <p>${n.teoria}</p></div>
+     <p><strong>Por qué debería importarte:</strong> ${n.importancia}</p>
+     <p class="fuente">Fuente: <a href="${n.url}" target="_blank" rel="noopener">${n.fuente}</a></p>
+   </article>`).join('');
+}).catch(()=>{document.getElementById('fecha').textContent='La edición de hoy se está preparando.';});
+</script></body></html>
