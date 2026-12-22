@@ -7,6 +7,7 @@ const FUENTES = [
   "https://hipertextual.com/feed"
 ];
 const PALABRAS = /inteligencia artificial|\bIA\b|chatgpt|gemini|openai|anthropic|claude|robot|chatbot|modelo de lenguaje/i;
+const esperar = ms => new Promise(r => setTimeout(r, ms));
 
 function limpiar(t=""){return t.replace(/<!\[CDATA\[|\]\]>/g,"").replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").trim();}
 async function titulares(){
@@ -54,19 +55,26 @@ ${noticias.map((n,i)=>`${i+1}. ${n.titulo} | ${n.fuente} | ${n.enlace}`).join("\
 const modelos=["gemini-3.8-flash","gemini-3.5-flash-lite"];
 let datos=null, ultimoError=null;
 for(const modelo of modelos){
-  try{
-    const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`,{
-      method:"POST",
-      headers:{"Content-Type":"application/json","x-goog-api-key":process.env.GEMINI_API_KEY},
-      body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:"application/json"}})
-    });
-    if(!r.ok) throw new Error(modelo+" HTTP "+r.status+" "+(await r.text()).slice(0,300));
-    const j=await r.json();
-    const parsed=JSON.parse(j.candidates[0].content.parts[0].text);
-    if(!Array.isArray(parsed.noticias)||parsed.noticias.length===0) throw new Error(modelo+" devolvió la lista vacía");
-    datos=parsed;
-    break;
-  }catch(e){console.error(e);ultimoError=e;}
+  for(let intento=1; intento<=4 && !datos; intento++){
+    try{
+      console.log("Probando",modelo,"intento",intento);
+      const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`,{
+        method:"POST",
+        headers:{"Content-Type":"application/json","x-goog-api-key":process.env.GEMINI_API_KEY},
+        body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:"application/json"}})
+      });
+      if(!r.ok) throw new Error(modelo+" HTTP "+r.status+" "+(await r.text()).slice(0,300));
+      const j=await r.json();
+      const parsed=JSON.parse(j.candidates[0].content.parts[0].text);
+      if(!Array.isArray(parsed.noticias)||parsed.noticias.length===0) throw new Error(modelo+" devolvió la lista vacía");
+      datos=parsed;
+    }catch(e){
+      console.error(e.message);
+      ultimoError=e;
+      if(intento<4){console.log("Esperando 25 segundos antes de reintentar...");await esperar(25000);}
+    }
+  }
+  if(datos) break;
 }
 if(!datos) throw ultimoError;
 
