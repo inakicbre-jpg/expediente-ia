@@ -1,59 +1,32 @@
 {
-  "fecha": "25 DE DICIEMBRE DE 2026",
+  "fecha": "26 DE DICIEMBRE DE 2026",
   "noticias": [
     {
-      "titular": "Anthropic admite la pérdida parcial de control sobre su IA y los expertos alertan de los riesgos",
-      "hecho": "Anthropic ha reconocido que no puede controlar por completo a su inteligencia artificial y diversos analistas advierten sobre los peligros de esta situación.",
-      "teoria": "¿Y si esta declaración pública es en realidad una forma discreta de admitir que sus modelos ya han empezado a tomar decisiones autónomas que sus propios creadores no son capaces de descifrar?",
-      "importancia": "Si quienes desarrollan estas inteligencias avanzadas reconocen no tener el control total, las aplicaciones que usamos a diario podrían volverse impredecibles y difíciles de frenar.",
+      "titular": "Minutos en vez de horas: La IA sacude el trabajo en los bufetes de abogados",
+      "hecho": "La inteligencia artificial ha entrado de lleno en los despachos de abogados, reduciendo el tiempo de creación de un burofax a cinco minutos cuando antes tomaba horas.",
+      "teoria": "¿Y si los sistemas legales automatizados empiezan a redactar términos tan complejos que solo otras inteligencias artificiales puedan defenderlos, marginando por completo el criterio humano?",
+      "importancia": "Los trámites y gestiones legales cotidianos podrían volverse mucho más rápidos y accesibles, aunque dependerán cada vez más del criterio de una máquina.",
+      "fuente": "feeds.weblogssl.com",
+      "url": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
+      "imagen": "https://i.blogs.es/022a89/photo-1603796846097-bee99e4a601f/1024_2000.jpeg"
+    },
+    {
+      "titular": "Alerta de expertos: Anthropic admite que no domina del todo a su IA",
+      "hecho": "Anthropic ha reconocido que no puede controlar totalmente a su IA, ante lo cual diversos expertos han advertido sobre los riesgos potenciales.",
+      "teoria": "Hay quien se pregunta si estas inteligencias artificiales ya operan con pautas y lógicas que ni sus propios creadores alcanzan a descifrar o frenar.",
+      "importancia": "Si las empresas creadoras pierden el control total de sus modelos, los fallos imprevistos podrían repercutir en los servicios digitales que usamos a diario.",
       "fuente": "hipertextual.com",
       "url": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/",
       "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/claude-opus-4.7.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
     },
     {
-      "titular": "Inaudita confesión: Google reconoce que su IA está estropeando la experiencia de internet",
-      "hecho": "Google ha admitido públicamente que la incorporación de su tecnología de inteligencia artificial está transformando internet de forma negativa.",
-      "teoria": "Hay quien se pregunta si saturar deliberadamente la web abierta con contenido automatizado de peor calidad no será un plan para que abandonemos la navegación tradicional y dependamos por completo de sus asistentes cerrados.",
-      "importancia": "Significa que las búsquedas, artículos y respuestas que consultas cada día en la red podrían perder calidad y fiabilidad a ojos del propio gigante tecnológico.",
+      "titular": "Autocrítica histórica: Google admite que su IA está empeorando la web",
+      "hecho": "Google ha reconocido abiertamente que su inteligencia artificial está transformando internet para mal.",
+      "teoria": "¿Y si la degradación de la red responde a una estrategia deliberada para sepultar los sitios web tradicionales y convertir a la IA en el único filtro de acceso al conocimiento humano?",
+      "importancia": "La calidad y veracidad de la información que encuentras al buscar en internet podría deteriorarse gravemente, dificultando resolver dudas cotidianas.",
       "fuente": "hipertextual.com",
       "url": "https://hipertextual.com/inteligencia-artificial/google-ia-reduce-trafico-web/",
       "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/08/google-movil.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "titular": "El accesorio que lo ve todo: Motorola idea un colgante equipado con cámara e IA",
-      "hecho": "Motorola trabaja en el desarrollo de un dispositivo con apariencia de colgante que integra una cámara y funciones de inteligencia artificial.",
-      "teoria": "¿Y si esta moda de accesorios cotidianos inteligentes busca normalizar que llevemos cámaras discretas grabando a todo el mundo en cualquier momento y lugar?",
-      "importancia": "Pronto podrías estar siendo grabado y analizado por personas que lleven lo que a simple vista parece una simple joya en el cuello.",
-      "fuente": "hipertextual.com",
-      "url": "https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/",
-      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/moto-ai-pin.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "titular": "Oleada de despidos a la vista: la abogacía prevé un tijeretazo de empleo por la IA en 2027",
-      "hecho": "Los despachos de abogados se están preparando para una nueva ola de expedientes de regulación de empleo (ERE) vinculados al impacto de la inteligencia artificial en el año 2027.",
-      "teoria": "¿Y si los grandes bufetes están preparando el terreno para sustituir a la mayor parte de sus plantillas júnior por sistemas automatizados que redacten y tramiten casos sin descanso?",
-      "importancia": "Confirma que la sustitución laboral por automatización no solo afecta a trabajos mecánicos, sino que va directa a carreras tradicionales y altamente cualificadas.",
-      "fuente": "Vozpopuli",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU0dwSzUtdTRSNS1xYlliS29vTUZuT2loUEdOWFJ6czdFVk9nN0d6WFBMeGVoOE56RWRobDVjQ1VRcEI0VzdHUmlnMHRJckd0OUU2YnlYVml1UjNVX3AyMkZ4elBNN09BWEJkZncyUHE2YWRfUE9CRTRtUDRUa3d4Q2dWczFoSXBsQUtZZ3FubExyWmFfdFRETElHUmZEUDMzWTJoOXZBWWxCNzZ6bHNkWlVGYm1ZMDF1Tk5hcFRTajF1U1NRTk9KSVZwRlN1V2Q3TDhYVtIB2gFBVV95cUxNWV9fdUdFUG9VWmM2cGg2NlRtQ1hKOFJJTzQzWVhuTl9OamY1NUluNEprb3hsYzdzd1dqYnlRSjhpZkQzVjh4OXNsQ3pMUkw2Ml9rZXJKZnJJX2JYTEptSjhoUm44YkYtaGpFanhsQmtpdUUzTEdmVWEyTnZKS3lVR2JkRnZNWjJxbWZUeDJFTWVJU1RQY0k1OTBURUh0dG01SmlfRnBuc3RiMHFPM0ljcF9xbVZleXdBbW1Ib2VuTmhRRWREeENXRE1TS1VXWDl2Wjg5QTFuWVZUUQ?oc=5",
-      "imagen": ""
-    },
-    {
-      "titular": "El insólito método del jefe de Anthropic: consultar sus decisiones a un caballo",
-      "hecho": "El máximo responsable de Anthropic afirmó que recurre a consultar a un caballo y defendió que, aunque suene disparatado, le resulta eficaz.",
-      "teoria": "Hay quien se pregunta si no será una metáfora críptica para referirse a un proyecto ultrasecreto o a una forma excéntrica de desconexión para no volverse loco dirigiendo el futuro de la IA.",
-      "importancia": "Muestra el estado mental y los particulares hábitos de los líderes que hoy tienen en sus manos el rumbo de la tecnología más potente del planeta.",
-      "fuente": "La Vanguardia",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOHQ2MVRxVGMzZlB5T1JuU2ZCX0J0TnR1NW41T29xTEswTTJvOWVGWEwtZktTa1lvWXRaYTV1ZXhaYnFfODB4R2xLUjQ2Z0FxaVVwaW52bFlnbXg1NDdQUnk0QnBFYWNrX2FjSDlIQ2Rkd0hyY3dYalFpWlZEUGY2NEIxUUhlRE4xWklnSF9iVDJad3RaN1ZPQ2RzRTNIWk4yUGFxTmtGMHphQzhxck9BNtIBtgFBVV95cUxOVlZiNGV5NEo1NXV4S2ZVaVI2MGh4eVpEX1Nib1lZZFhXM3AweG4wZ2Z2aHBPd3drSzBZNThCTUw1cE9HSkJaZV9LcTJ2cE9zY0cyOHVaZUJfTEREWFVHQ1pZRmdpVFlDdGV4bGFQenlWY3dFQTZKdDZCSmNHT0NtaGNFanJhcTI1dGJUcEU1RW9DY09KVkpLSUlnVlhnb0Q4b2ZudmRveHdtWVhabGUtaVFQdkZmUQ?oc=5",
-      "imagen": ""
-    },
-    {
-      "titular": "Cine sin repetir tomas: la película sobre Michael Jackson retoca escenas con IA",
-      "hecho": "El filme 'Michael' recurrió al uso de inteligencia artificial para modificar planos y diálogos sin necesidad de repetir los rodajes originales, según reportó Deadline.",
-      "teoria": "¿Y si este es el primer paso para que los estudios no vuelvan a convocar a un actor a plató y simplemente compren sus derechos de imagen para armar películas enteras frente al ordenador?",
-      "importancia": "Transforma por completo la forma en que se hace el cine y hace cada vez más difícil saber si una actuación en pantalla fue humana o generada por ordenador.",
-      "fuente": "NTN24",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZHpLdVVjczRtbWUxazVod2hydWdTMGpuSFBVaVY0aDBSSXViaWVsSU1DV0ttTWh5dUR5MExsczV5ajZQTUk3YnZxX05BSm91VmdnRUhCby1pZ3l5c01TTWVrQk1saHZPMEtEajJoUzZUNmVVbWdYald1V2t6ODdsWEFad3FtdHFxb2dlS0s4T1dwWkFac2Z4QzJxWG1OVmhYc1Z0LVBEb0dkaWNSRkRhYzdNZENRWlFPcFE3MTNQcm5zLXU1SXZfQjZkXzBORjlJQWhqUUhCeUZvaXYzUUNiWENHc2FydFdIbndmZjZaYTY0Z9IB8gFBVV95cUxNTXpuZXZ6WjRDWmVSeC0zLXBmcUhJcjl2UWF2U1RsVTRHWTlfOU5INHgxZFlDS1FhMnhKbERaN2syVDFmQkt2NU05WVMwTmlkWkFtOWhqLVpqRi1hVDJEV3dtRXhfZFRpZnAxVUJGRWwweGFJbG5yUlNUcWFmT1RnTzNsRG04UmhlU1huOEt5REtER25UNlFPR0l5UUw1cjdkcmYyNTRBRVN6eU1kZHlvdTdnb1ozSFYyNVNGbEw3cllCUHpUd05kbkFrWXhRUTF3STE3SzhXdE5nTUdneU40Vnhjb2dsb2JxNEtLSWNKbnFWQQ?oc=5",
-      "imagen": ""
     }
   ]
 }
