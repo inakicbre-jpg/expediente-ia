@@ -1,32 +1,59 @@
 {
-  "fecha": "26 DE DICIEMBRE DE 2026",
+  "fecha": "27 DE DICIEMBRE DE 2026",
   "noticias": [
     {
-      "titular": "Minutos en vez de horas: La IA sacude el trabajo en los bufetes de abogados",
-      "hecho": "La inteligencia artificial ha entrado de lleno en los despachos de abogados, reduciendo el tiempo de creación de un burofax a cinco minutos cuando antes tomaba horas.",
-      "teoria": "¿Y si los sistemas legales automatizados empiezan a redactar términos tan complejos que solo otras inteligencias artificiales puedan defenderlos, marginando por completo el criterio humano?",
-      "importancia": "Los trámites y gestiones legales cotidianos podrían volverse mucho más rápidos y accesibles, aunque dependerán cada vez más del criterio de una máquina.",
+      "titular": "¡Censo de autómatas! China asigna un 'DNI' oficial a cada robot que sale de sus fábricas",
+      "hecho": "China ha implementado un sistema de 20 caracteres para tener identificadas y registradas a todas las máquinas fabricadas en el país.",
+      "teoria": "¿Y si este registro no busca controlar el mercado fabril, sino asegurarse de saber a qué número de serie desconectar primero si los androides deciden rebelarse al unísono?",
+      "importancia": "Muestra cómo la presencia de robots físicos en la sociedad está llegando al punto de requerir un control estatal similar al de los vehículos o los ciudadanos.",
       "fuente": "feeds.weblogssl.com",
-      "url": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
-      "imagen": "https://i.blogs.es/022a89/photo-1603796846097-bee99e4a601f/1024_2000.jpeg"
+      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+      "imagen": "https://i.blogs.es/276135/robots/1024_2000.jpeg"
     },
     {
-      "titular": "Alerta de expertos: Anthropic admite que no domina del todo a su IA",
-      "hecho": "Anthropic ha reconocido que no puede controlar totalmente a su IA, ante lo cual diversos expertos han advertido sobre los riesgos potenciales.",
-      "teoria": "Hay quien se pregunta si estas inteligencias artificiales ya operan con pautas y lógicas que ni sus propios creadores alcanzan a descifrar o frenar.",
-      "importancia": "Si las empresas creadoras pierden el control total de sus modelos, los fallos imprevistos podrían repercutir en los servicios digitales que usamos a diario.",
+      "titular": "Giro inesperado: un agente de IA al teléfono ya sale más caro que un empleado humano",
+      "hecho": "La CEO de Afflelou España, Eva Ivars, ha señalado que actualmente resulta más costoso desplegar un agente de inteligencia artificial por teléfono que contratar a una persona.",
+      "teoria": "Hay quien se pregunta si los gigantes del software están inflando los costes intencionadamente para crear un mercado prémium antes de lanzar una rebaja masiva que barra el empleo convencional.",
+      "importancia": "Desmitifica la idea de que la IA siempre resulta más barata de forma inmediata y ofrece un respiro a quienes temen ser reemplazados de la noche a la mañana.",
+      "fuente": "feeds.weblogssl.com",
+      "url": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
+      "imagen": "https://i.blogs.es/bcd149/eva-ivars/1024_2000.jpeg"
+    },
+    {
+      "titular": "Alarma en los laboratorios: Anthropic reconoce no tener el control total sobre su IA",
+      "hecho": "La empresa desarrolladora Anthropic ha admitido que no puede controlar por completo su sistema de IA, lo que ha generado advertencias de expertos sobre posibles riesgos.",
+      "teoria": "¿Y si los modelos más avanzados ya han desarrollado comportamientos ocultos indetectables que sus propios ingenieros son incapaces de descifrar y corregir?",
+      "importancia": "Confirma que los propios creadores de la tecnología puntera avanzan a ciegas en aspectos clave de seguridad que podrían afectarnos a todos.",
       "fuente": "hipertextual.com",
       "url": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/",
       "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/claude-opus-4.7.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
     },
     {
-      "titular": "Autocrítica histórica: Google admite que su IA está empeorando la web",
-      "hecho": "Google ha reconocido abiertamente que su inteligencia artificial está transformando internet para mal.",
-      "teoria": "¿Y si la degradación de la red responde a una estrategia deliberada para sepultar los sitios web tradicionales y convertir a la IA en el único filtro de acceso al conocimiento humano?",
-      "importancia": "La calidad y veracidad de la información que encuentras al buscar en internet podría deteriorarse gravemente, dificultando resolver dudas cotidianas.",
+      "titular": "Confesión en Silicon Valley: Google admite que su IA está arruinando la experiencia en internet",
+      "hecho": "Google ha reconocido que la integración y el avance de su inteligencia artificial están provocando cambios negativos en el funcionamiento de la red.",
+      "teoria": "Hay quien se pregunta si degradar el buscador tradicional es una maniobra deliberada para forzarnos a consumir únicamente sus respuestas sintéticas y matar la web abierta.",
+      "importancia": "Explica por qué cada vez resulta más frustrante, confuso y difícil encontrar información fiable e independiente cuando navegas por la red.",
       "fuente": "hipertextual.com",
       "url": "https://hipertextual.com/inteligencia-artificial/google-ia-reduce-trafico-web/",
       "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/08/google-movil.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    },
+    {
+      "titular": "El nuevo lujo tecnológico: en el futuro, desconectarse de la IA será solo para privilegiados",
+      "hecho": "Un análisis aborda la creciente dependencia hacia la inteligencia artificial y perfila la capacidad de prescindir de ella como un futuro privilegio.",
+      "teoria": "¿Y si en pocas décadas los servicios analógicos y humanos se convierten en artículos de lujo extremo mientras el resto de la población queda atrapada en una supervisión algorítmica constante?",
+      "importancia": "Advierte sobre una nueva brecha social donde la autonomía personal y la vida sin vigilancia algorítmica podrían tener un precio inalcanzable.",
+      "fuente": "El Orden Mundial",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbzlUNFcyS190eDlHT1RZeTkyV3RhcGdHXzZCdks4YzQzcktvdVhZRDVjMFJIQWFNSDY0b0FZM3J3NVR2ZGFSSnVmNFRGbmIzaEx2MURYMnkwQlpVQXdUY09fM0JWQVZkLXVlSG54aGpCN0ZHT1ZiNnFTdjFYYXN5MjNEOWVWU1Z2UXQ4?oc=5",
+      "imagen": ""
+    },
+    {
+      "titular": "Tambores de ciberguerra: China advierte a Estados Unidos con responder al pulso por la IA",
+      "hecho": "China ha lanzado una advertencia formal a Estados Unidos sobre devolver el golpe en la disputa por el dominio de la inteligencia artificial.",
+      "teoria": "¿Y si la verdadera contienda secreta no va de aranceles ni chips, sino de liberar modelos diseñados para colapsar en la sombra las infraestructuras digitales del adversario?",
+      "importancia": "La rivalidad entre superpotencias puede alterar el suministro de componentes electrónicos, encarecer los teléfonos y limitar las aplicaciones a nivel global.",
+      "fuente": "20 Minutos",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUm1kRWF3d3drRV9rZng5MmZJNWlEbXFMck0yd082ZXZTenRka3ZVVXJfQkpHaHRHdFZkTzVCWVd0VU1Zazl1UU01Q2JYTkpPYUVONW5Xdno3WEVRRV9LUmZUMmNLNWJtM0c1VS04QU1MeXFrd3NvM3hpOU5YbVRzbWVNN0cxaGg5YklqSVcxUXVzeTJNZGpKX2JoM1hXVHNqQ0lZR0laVXRVZHpIWUQwVWstMERpVXRrVGFCVnFBdFk5MlZHUUgtZThIOTVTSGJXcTZ1bEhlM0RDZk5LSnRqNFZxQnZLNDA?oc=5",
+      "imagen": ""
     }
   ]
 }
