@@ -1,59 +1,59 @@
 {
-  "fecha": "29 DE DICIEMBRE DE 2026",
+  "fecha": "30 DE DICIEMBRE DE 2026",
   "noticias": [
     {
-      "titular": "¡ALERTA ROJA EN ANTHROPIC! LA EMPRESA ADMITE QUE NO PUEDE CONTROLAR DEL TODO A SU IA",
-      "hecho": "Anthropic ha reconocido que no puede controlar por completo a su inteligencia artificial, mientras expertos alertan de los riesgos que esto supone.",
-      "teoria": "¿Y si los modelos más avanzados ya han empezado a desarrollar pequeños resquicios de autonomía interna que resultan indetectables e imposibles de frenar para sus propios creadores?",
-      "importancia": "Si las propias empresas pioneras admiten fallas de control, los sistemas que usamos a diario podrían actuar de formas totalmente imprevistas.",
-      "fuente": "hipertextual.com",
-      "url": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/",
-      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/claude-opus-4.7.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "titular": "DUDAS EN LA CÚPULA: EL CEO DE MICROSOFT CUESTIONA SI LA IA HARÁ VIVIR MEJOR A LA GENTE",
-      "hecho": "Satya Nadella, CEO de Microsoft, confesó que en ocasiones se pregunta si todo el desarrollo actual de la inteligencia artificial realmente logrará que las personas vivan mejor.",
-      "teoria": "Hay quien se pregunta si los altos ejecutivos ya intuyen que la IA generará más disrupción y caos que bienestar, pero no pueden detener la inercia del mercado tecnológico.",
-      "importancia": "Que el líder de una de las mayores empresas detrás de la IA exprese estas dudas nos obliga a reflexionar sobre si esta tecnología realmente nos beneficia o solo nos acelera.",
+      "titular": "Alarma en Google: Confirman la sustracción de código de dos modelos de Gemini 4",
+      "hecho": "Google confirmó el robo de código de dos de sus modelos de Gemini 4 sin especificar qué cantidad exacta de material fue sustraída.",
+      "teoria": "¿Y si este robo fue orquestado por un grupo encubierto para entrenar una IA clandestina fuera del control de cualquier corporación?",
+      "importancia": "Demuestra que ni los mayores gigantes de la tecnología están a salvo de brechas que pueden comprometer sus algoritmos clave.",
       "fuente": "feeds.weblogssl.com",
-      "url": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
-      "imagen": "https://i.blogs.es/5759a2/original/1024_2000.jpeg"
+      "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+      "imagen": "https://i.blogs.es/731187/original/1024_2000.jpeg"
     },
     {
-      "titular": "RETIRADA TRAS LA SOSPECHA: CLAUDE DESACTIVA UNA FUNCIÓN OCULTA DE SU APP TRAS ACUSACIONES DE SPYWARE",
-      "hecho": "Claude ha eliminado una función oculta de su aplicación para ordenadores de escritorio después de recibir acusaciones de actuar como software espía.",
-      "teoria": "¿Y si muchas de las aplicaciones cotidianas ya incorporan pequeños ojos invisibles diseñados para rastrear nuestros escritorios y solo los retiran cuando alguien los descubre?",
-      "importancia": "Nos recuerda la vulnerabilidad a la que nos exponemos al instalar software en el ordenador sin saber con certeza qué datos puede estar observando en segundo plano.",
-      "fuente": "hipertextual.com",
-      "url": "https://hipertextual.com/inteligencia-artificial/anthropic-desactiva-polemica-funcion-umber-finch-apps-escritorio-claude/",
-      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/claude-laptop-1.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+      "titular": "Tus partidas bajo la lupa: PlayStation usará datos de usuarios para entrenar IA sin opción de rechazo",
+      "hecho": "La nueva letra pequeña de PlayStation permite entrenar inteligencia artificial con los datos de sus usuarios y no ofrece un botón para desactivarlo.",
+      "teoria": "¿Y si están mapeando las reacciones y reflejos de millones de jugadores para diseñar una mente digital capaz de predecir cualquier comportamiento humano?",
+      "importancia": "Afecta directamente a la privacidad de quienes juegan en consola, ya que su información se utilizará obligatoriamente para alimentar modelos de IA.",
+      "fuente": "feeds.weblogssl.com",
+      "url": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+      "imagen": "https://i.blogs.es/f66655/playstation-privacidad/1024_2000.jpeg"
     },
     {
-      "titular": "DE LA FICCIÓN AL SUBSUELO: CREAN EN SUIZA UN ROBOT EXCAVADOR AL ESTILO 'DUNE'",
-      "hecho": "Científicos suizos han desarrollado un robot capaz de excavar y analizar el suelo de forma autónoma, comparado con los gusanos de arena de la saga 'Dune'.",
-      "teoria": "¿Y si esta tecnología subterránea acaba siendo utilizada para crear redes de vigilancia oculta bajo nuestros pies sin que nadie en la superficie se percate?",
-      "importancia": "Este avance puede revolucionar el estudio geológico, la agricultura de precisión y la detección de riesgos en el terreno sobre el que construimos nuestras casas.",
+      "titular": "Programación de bolsillo: ChatGPT ya permite crear y probar aplicaciones de iPhone desde el móvil",
+      "hecho": "ChatGPT ha incorporado la función de diseñar y testear aplicaciones para iPhone de manera directa desde el propio teléfono.",
+      "teoria": "Hay quien se pregunta si las tiendas de aplicaciones tradicionales están condenadas a desaparecer porque la IA permitirá que cada persona se genere su propio software a medida.",
+      "importancia": "Facilita que cualquier usuario sin conocimientos avanzados de programación empiece a crear sus propias herramientas móviles en minutos.",
+      "fuente": "feeds.weblogssl.com",
+      "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+      "imagen": "https://i.blogs.es/6f078c/openai/1024_2000.png"
+    },
+    {
+      "titular": "Claude bajo escrutinio: Anthropic justifica por qué analizó miles de ordenadores sin avisar",
+      "hecho": "Anthropic ofreció explicaciones públicas tras revelarse que Claude examinó los ordenadores de miles de usuarios sin previo aviso.",
+      "teoria": "¿Y si las aplicaciones de inteligencia artificial ya están recopilando patrones de trabajo en local para sustituir paulatinamente las tareas cotidianas que hacemos en el PC?",
+      "importancia": "Plantea serias dudas sobre qué permisos y accesos reales toman los programas de IA instalados en los dispositivos personales.",
+      "fuente": "feeds.weblogssl.com",
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+      "imagen": "https://i.blogs.es/b7d511/claude-desktop-ordenador-vigilancia-portada/1024_2000.jpeg"
+    },
+    {
+      "titular": "De la ficción al subsuelo: Desarrollan en Suiza un robot excavador inspirado en 'Dune'",
+      "hecho": "Científicos suizos han fabricado un robot que se desplaza excavando bajo tierra mientras analiza el suelo, emulando a los gusanos de 'Dune'.",
+      "teoria": "Hay quien se pregunta si estos robots subterráneos acabarán operando en enjambres autónomos indetectables bajo las ciudades del futuro.",
+      "importancia": "Muestra el avance de la robótica autónoma aplicada a la exploración de terrenos difíciles y la ingeniería del subsuelo.",
       "fuente": "feeds.weblogssl.com",
       "url": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo",
       "imagen": "https://i.blogs.es/b6e979/gusano-de-arena-dune/1024_2000.jpeg"
     },
     {
-      "titular": "EL PODER DE LOS OFICIOS: ASEGURAN QUE LA IA CONVERTIRÁ A LOS ELECTRICISTAS EN LOS MEJOR PAGADOS",
-      "hecho": "Un electricista con más de 25 años de experiencia sostiene que la IA revalorizará las profesiones técnicas manuales, donde los ingresos ya superan los 2.000 euros.",
-      "teoria": "Hay quien se pregunta si la saturación de automatización digital provocará un colapso del trabajo de oficina, convirtiendo a los que saben manejar herramientas físicas en la nueva élite laboral.",
-      "importancia": "Muestra un giro esperanzador en el mercado de trabajo: los oficios manuales y prácticos se perfilan como refugios seguros frente al reemplazo algorítmico.",
+      "titular": "Duda en la cima: El CEO de Microsoft cuestiona si la IA realmente mejorará nuestras vidas",
+      "hecho": "Satya Nadella, máximo responsable de Microsoft, confesó que en ocasiones se pregunta si el desarrollo de la IA realmente logrará que la gente viva mejor.",
+      "teoria": "¿Y si los propios líderes tecnológicos temen haber desatado una carrera imparable que transforme el mercado laboral más rápido de lo que la sociedad puede asimilar?",
+      "importancia": "Refleja que incluso los impulsores de estas tecnologías tienen incertidumbre sobre el impacto real que la IA tendrá en el bienestar ciudadano.",
       "fuente": "feeds.weblogssl.com",
-      "url": "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
-      "imagen": "https://i.blogs.es/290699/electricista/1024_2000.jpeg"
-    },
-    {
-      "titular": "HORIZONTE 2027: EL AÑO CLAVE EN QUE SE DECIDIRÁ EL IMPACTO REAL DE LA IA EN LA ECONOMÍA",
-      "hecho": "Los análisis económicos sitúan al año 2027 como el momento de la verdad para determinar el impacto definitivo de la inteligencia artificial en la economía global.",
-      "teoria": "¿Y si 2027 no es una fecha de balance económico, sino el punto de no retorno en el que las decisiones financieras mundiales pasen a ser tomadas sin intervención humana?",
-      "importancia": "Anticipa la fecha límite en la que veremos si las promesas de la IA transforman para bien nuestro coste de vida o si reestructuran por completo el empleo tradicional.",
-      "fuente": "EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdWxzYkliS0YwNHpyVGxKOTZPRjZXUTV1c2o4VWFsLVpuUDBnNHhPYk5CMktiUjJIemNnVFAtMGllYzlsTDRNZFd5dFN4YktxVG15bUplZWNyTVAyVFlMNnVSU2pfR2NndGNjTjZjMy1oS2JKQmRRY0VQb0ZFSWo5aGpjeFIxdU8ycVV2Y05zZkFOMHI0X3BqUnNBWkRDWEtBOVV6aG5YSHFoWkYxanI0U3lZdy0wd3B3ZXZRQWxKRVNpdXI4SlFyRWpfbmVBNWNKQU91ei1QSDDSAewBQVVfeXFMTmZlVHFsdU5EQkhGSGs0V0FrUlpNTGpRNzVRSmRFYlZXTnpUdnpfTWJIWm1sZTJROHZCd3dCSTVGY2N3Y2swLWtTMHZ2S1lQX1EyamRuQlBWTmdXa3VFcUE5V09WVkVjaEtOWUQ0dV9wSXVJcFRmZ1hOMExuc2hrd1NadjdBc3JfbXN6bFFSMVJqcHdYajFsS0NFZG5xcV95NmtwVndMellkOHpxVFJpdjZJcGRSZnd1NHpmWHhHb09KUGg3eXBTSkZaclAzQ3FUWU5IcHRmNk9MOEl6TFA0RDRQOWREV1NHU0FEQ0M?oc=5",
-      "imagen": ""
+      "url": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+      "imagen": "https://i.blogs.es/5759a2/original/1024_2000.jpeg"
     }
   ]
 }
