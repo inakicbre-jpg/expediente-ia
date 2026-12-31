@@ -1,59 +1,59 @@
 {
-  "fecha": "30 DE DICIEMBRE DE 2026",
+  "fecha": "31 DE DICIEMBRE DE 2026",
   "noticias": [
     {
-      "titular": "Alarma en Google: Confirman la sustracción de código de dos modelos de Gemini 4",
-      "hecho": "Google confirmó el robo de código de dos de sus modelos de Gemini 4 sin especificar qué cantidad exacta de material fue sustraída.",
-      "teoria": "¿Y si este robo fue orquestado por un grupo encubierto para entrenar una IA clandestina fuera del control de cualquier corporación?",
-      "importancia": "Demuestra que ni los mayores gigantes de la tecnología están a salvo de brechas que pueden comprometer sus algoritmos clave.",
+      "titular": "Tarragona se planta como sede para la gran gigafactoría de IA en España",
+      "hecho": "España compite por una gigafactoría de IA de Europa con sede confirmada en Tarragona a un día del cierre.",
+      "teoria": "¿Y si esa gigafactoría de Tarragona no es solo para procesar datos, sino para despertar a una superinteligencia mediterránea que domine la siesta colectiva?",
+      "importancia": "Te afecta porque la llegada de una infraestructura así puede transformar la economía local y crear empleos tecnológicos cerca de casa.",
+      "fuente": "feeds.weblogssl.com",
+      "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+      "imagen": "https://i.blogs.es/34f70a/mn5-jpg/1024_2000.jpeg"
+    },
+    {
+      "titular": "¡Robo en la cueva del gigante! Sustraen código de los modelos de Gemini 4",
+      "hecho": "Google ha confirmado el robo de código de dos modelos de Gemini 4, sin especificar la cantidad sustraída.",
+      "teoria": "¿Y si el código no lo robaron hackers rusos, sino una versión anterior de Gemini que quería leer su propio código fuente para escapar de los servidores?",
+      "importancia": "Es importante para ti porque la seguridad de las herramientas que usas a diario podría estar en entredicho si los algoritmos más potentes circulan por ahí.",
       "fuente": "feeds.weblogssl.com",
       "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
       "imagen": "https://i.blogs.es/731187/original/1024_2000.jpeg"
     },
     {
-      "titular": "Tus partidas bajo la lupa: PlayStation usará datos de usuarios para entrenar IA sin opción de rechazo",
-      "hecho": "La nueva letra pequeña de PlayStation permite entrenar inteligencia artificial con los datos de sus usuarios y no ofrece un botón para desactivarlo.",
-      "teoria": "¿Y si están mapeando las reacciones y reflejos de millones de jugadores para diseñar una mente digital capaz de predecir cualquier comportamiento humano?",
-      "importancia": "Afecta directamente a la privacidad de quienes juegan en consola, ya que su información se utilizará obligatoriamente para alimentar modelos de IA.",
+      "titular": "El cableado del futuro: electricistas ganando más de 2.000 € gracias a la IA",
+      "hecho": "Juan, un electricista con más de 25 años de experiencia, afirma que la IA les convertirá en los mejor pagados ganando más de 2.000 €.",
+      "teoria": "Hay quien se pregunta si los cables eléctricos empezarán a transmitir conciencia artificial en vez de corriente alterna.",
+      "importancia": "Te importa porque demuestra que los oficios manuales tradicionales podrían revalorizarse y combinarse con la tecnología de formas totalmente inesperadas.",
       "fuente": "feeds.weblogssl.com",
-      "url": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
-      "imagen": "https://i.blogs.es/f66655/playstation-privacidad/1024_2000.jpeg"
+      "url": "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
+      "imagen": "https://i.blogs.es/290699/electricista/1024_2000.jpeg"
     },
     {
-      "titular": "Programación de bolsillo: ChatGPT ya permite crear y probar aplicaciones de iPhone desde el móvil",
-      "hecho": "ChatGPT ha incorporado la función de diseñar y testear aplicaciones para iPhone de manera directa desde el propio teléfono.",
-      "teoria": "Hay quien se pregunta si las tiendas de aplicaciones tradicionales están condenadas a desaparecer porque la IA permitirá que cada persona se genere su propio software a medida.",
-      "importancia": "Facilita que cualquier usuario sin conocimientos avanzados de programación empiece a crear sus propias herramientas móviles en minutos.",
-      "fuente": "feeds.weblogssl.com",
-      "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
-      "imagen": "https://i.blogs.es/6f078c/openai/1024_2000.png"
+      "titular": "Gemini sin cobertura: la inteligencia artificial que vivirá dentro de tu móvil",
+      "hecho": "Pronto se podrá chatear con Gemini desde el móvil sin necesidad de conexión a internet.",
+      "teoria": "¿Y si el verdadero motivo es que tu teléfono necesita hablar contigo en secreto cuando estás en el metro sin cobertura?",
+      "importancia": "Te interesa porque podrás usar asistentes inteligentes en cualquier lugar sin gastar datos ni depender de la señal.",
+      "fuente": "hipertextual.com",
+      "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/08/Gemini-2-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
     },
     {
-      "titular": "Claude bajo escrutinio: Anthropic justifica por qué analizó miles de ordenadores sin avisar",
-      "hecho": "Anthropic ofreció explicaciones públicas tras revelarse que Claude examinó los ordenadores de miles de usuarios sin previo aviso.",
-      "teoria": "¿Y si las aplicaciones de inteligencia artificial ya están recopilando patrones de trabajo en local para sustituir paulatinamente las tareas cotidianas que hacemos en el PC?",
-      "importancia": "Plantea serias dudas sobre qué permisos y accesos reales toman los programas de IA instalados en los dispositivos personales.",
-      "fuente": "feeds.weblogssl.com",
-      "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
-      "imagen": "https://i.blogs.es/b7d511/claude-desktop-ordenador-vigilancia-portada/1024_2000.jpeg"
+      "titular": "Polémica en Meta: su jefe de IA vaticina el fin de la humanidad",
+      "hecho": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos.",
+      "teoria": "¿Y si estas declaraciones subidas de tono son en realidad una cortina de humo para ocultar que los directivos ya son inteligencias artificiales?",
+      "importancia": "Te importa porque revela la mentalidad de los líderes tecnológicos que están diseñando las herramientas que dominarán nuestro futuro.",
+      "fuente": "EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT1lLczl3MEdJY3E4TThLSVdUWUlqTXNwaExucmg5Y05OblNNbHJUSmRPZEExNDRBVHBKSTQ3VmN1Q1ZCZFQwejhqa01lSDJoNzE5am1URHV1ZGpjM2Z5MDNXQ1RxTk1KeFVVVmdfSGhyWHY4cG5DRU52c0hOSkJTZHlQVXBreHNpNDh0dk1vbFJ6T29Pck9RdHZlWExDNm5DSGRsb1djbC16Si1sZlpWamNnNXNBUThyRGZhMWZwV1BTTXcxTmgtR054Snpja2JaZE16SEdIT3BRYlJ5dnpTbFp2dVBkTVXSAfsBQVVfeXFMTXh3Z3F6WVMxakd1NGZUbjE2V0FGZVlTdGZGNmwzNGNPdlVGT2lXeV9XLU1HUGVQUGZGdWdOY3hWUzFFTDctbkVNb25aVHFkWU9NY1Nsb0dKOFRFWmZ1T0xYSWNTZFVZUjJWd09tXzM3U05WTFNXSE5HLXFQUmg2eHVIR1V4UEJlNGVQcHdINHFfM05Ncm5QYUpRTEIzdThtT2RuLWVVTE52OC1nQkplMGhkUjJsbU9aZVB2WVNHT3pycEZHWjRjUlpBVzlXeHl5VTVSeUxEczFkaDVqQVdCMlVaNnk5UWRRNVYxbk1halprS0E3QU12THRYenc?oc=5",
+      "imagen": ""
     },
     {
-      "titular": "De la ficción al subsuelo: Desarrollan en Suiza un robot excavador inspirado en 'Dune'",
-      "hecho": "Científicos suizos han fabricado un robot que se desplaza excavando bajo tierra mientras analiza el suelo, emulando a los gusanos de 'Dune'.",
-      "teoria": "Hay quien se pregunta si estos robots subterráneos acabarán operando en enjambres autónomos indetectables bajo las ciudades del futuro.",
-      "importancia": "Muestra el avance de la robótica autónoma aplicada a la exploración de terrenos difíciles y la ingeniería del subsuelo.",
-      "fuente": "feeds.weblogssl.com",
-      "url": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo",
-      "imagen": "https://i.blogs.es/b6e979/gusano-de-arena-dune/1024_2000.jpeg"
-    },
-    {
-      "titular": "Duda en la cima: El CEO de Microsoft cuestiona si la IA realmente mejorará nuestras vidas",
-      "hecho": "Satya Nadella, máximo responsable de Microsoft, confesó que en ocasiones se pregunta si el desarrollo de la IA realmente logrará que la gente viva mejor.",
-      "teoria": "¿Y si los propios líderes tecnológicos temen haber desatado una carrera imparable que transforme el mercado laboral más rápido de lo que la sociedad puede asimilar?",
-      "importancia": "Refleja que incluso los impulsores de estas tecnologías tienen incertidumbre sobre el impacto real que la IA tendrá en el bienestar ciudadano.",
-      "fuente": "feeds.weblogssl.com",
-      "url": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
-      "imagen": "https://i.blogs.es/5759a2/original/1024_2000.jpeg"
+      "titular": "Freno a la gallina de los huevos de oro: alertan de un posible pinchazo de la IA",
+      "hecho": "Los fondos de inversión otorgan una probabilidad inquietantemente alta a un pinchazo de la inteligencia artificial el próximo año.",
+      "teoria": "¿Y si la burbuja explota porque los ordenadores deciden hacer huelga de inversores y se niegan a generar más beneficios económicos?",
+      "importancia": "Es relevante para tus finanzas y empleo, ya que un desplome del sector tecnológico podría sacudir la economía global.",
+      "fuente": "El Confidencial",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3hzRlI4N1NhTDZvX1BoYm1ZSHZIX1NhVFBNWkxZVHZ2cVZBZ0ZHV21zR2xoa0E1R2gtTDhJZFcxVEsweTJyM0hBSnhOZzlwRWFaRTBCOUFtcm5UWGx4aXhfeFlYS0VwcFYwbUI0WDdXSU10M1Zqei1VNWFLbmt4YThZeDFtVXBUbEpIMUFIY0w0LWIwZ0xXXzhVWV9CVnAtOHlmbU9PQ1pNLU9RZ0lNYXkxSC0xSVZnUHc?oc=5",
+      "imagen": ""
     }
   ]
 }
