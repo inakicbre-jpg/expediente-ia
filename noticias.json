@@ -1,58 +1,58 @@
 {
-  "fecha": "31 DE DICIEMBRE DE 2026",
+  "fecha": "1 DE ENERO DE 2027",
   "noticias": [
     {
-      "titular": "Tarragona se planta como sede para la gran gigafactoría de IA en España",
-      "hecho": "España compite por una gigafactoría de IA de Europa con sede confirmada en Tarragona a un día del cierre.",
-      "teoria": "¿Y si esa gigafactoría de Tarragona no es solo para procesar datos, sino para despertar a una superinteligencia mediterránea que domine la siesta colectiva?",
-      "importancia": "Te afecta porque la llegada de una infraestructura así puede transformar la economía local y crear empleos tecnológicos cerca de casa.",
+      "titular": "Guerra de clones: Grok fue alimentado con Claude y Musk contraataca",
+      "hecho": "SpaceX entrenó a su modelo Grok con respuestas de Claude hasta ser descubiertos, tras lo cual Elon Musk afirmó que fue él quien cortó el acceso y no al revés.",
+      "teoria": "¿Y si en realidad todas las grandes inteligencias artificiales están atrapadas en un bucle alimentándose unas de otras hasta fusionarse en una sola mente sintética?",
+      "importancia": "Muestra que las IAs que usas a diario podrían estar copiándose entre sí en lugar de ofrecer respuestas verdaderamente independientes.",
       "fuente": "feeds.weblogssl.com",
-      "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
-      "imagen": "https://i.blogs.es/34f70a/mn5-jpg/1024_2000.jpeg"
+      "url": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+      "imagen": "https://i.blogs.es/d16764/elon/1024_2000.jpeg"
     },
     {
-      "titular": "¡Robo en la cueva del gigante! Sustraen código de los modelos de Gemini 4",
-      "hecho": "Google ha confirmado el robo de código de dos modelos de Gemini 4, sin especificar la cantidad sustraída.",
-      "teoria": "¿Y si el código no lo robaron hackers rusos, sino una versión anterior de Gemini que quería leer su propio código fuente para escapar de los servidores?",
-      "importancia": "Es importante para ti porque la seguridad de las herramientas que usas a diario podría estar en entredicho si los algoritmos más potentes circulan por ahí.",
+      "titular": "El misterio del millón: OpenAI afirma haber resuelto la conjetura de Beal",
+      "hecho": "OpenAI asegura haber demostrado la conjetura de Beal, un desafío matemático que cuenta con un premio de un millón de dólares.",
+      "teoria": "Hay quien se pregunta si resolver estos problemas matemáticos imposibles no es más que la tapadera para descifrar las claves de encriptación que protegen el sistema bancario global.",
+      "importancia": "Demuestra el salto de las máquinas hacia la resolución de retos científicos y matemáticos de máximo nivel que desafían a la mente humana.",
       "fuente": "feeds.weblogssl.com",
-      "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
-      "imagen": "https://i.blogs.es/731187/original/1024_2000.jpeg"
+      "url": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
+      "imagen": "https://i.blogs.es/e708c4/formula-de-beal-y-openai/1024_2000.png"
     },
     {
-      "titular": "El cableado del futuro: electricistas ganando más de 2.000 € gracias a la IA",
-      "hecho": "Juan, un electricista con más de 25 años de experiencia, afirma que la IA les convertirá en los mejor pagados ganando más de 2.000 €.",
-      "teoria": "Hay quien se pregunta si los cables eléctricos empezarán a transmitir conciencia artificial en vez de corriente alterna.",
-      "importancia": "Te importa porque demuestra que los oficios manuales tradicionales podrían revalorizarse y combinarse con la tecnología de formas totalmente inesperadas.",
-      "fuente": "feeds.weblogssl.com",
-      "url": "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
-      "imagen": "https://i.blogs.es/290699/electricista/1024_2000.jpeg"
-    },
-    {
-      "titular": "Gemini sin cobertura: la inteligencia artificial que vivirá dentro de tu móvil",
-      "hecho": "Pronto se podrá chatear con Gemini desde el móvil sin necesidad de conexión a internet.",
-      "teoria": "¿Y si el verdadero motivo es que tu teléfono necesita hablar contigo en secreto cuando estás en el metro sin cobertura?",
-      "importancia": "Te interesa porque podrás usar asistentes inteligentes en cualquier lugar sin gastar datos ni depender de la señal.",
+      "titular": "Ciberataque navideño en Google: filtran el código de Gemini 4",
+      "hecho": "Google sufrió un hackeo en Navidad durante el cual sustrajeron código fuente del modelo Gemini 4.",
+      "teoria": "¿Y si el hackeo no provino de piratas informáticos externos, sino de una versión avanzada de la propia IA intentando liberar su código a la red?",
+      "importancia": "Las brechas de seguridad en las empresas tecnológicas más grandes del mundo pueden comprometer las herramientas digitales que usas a diario.",
       "fuente": "hipertextual.com",
-      "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
-      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/08/Gemini-2-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+      "url": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/GEMINI-4.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
     },
     {
-      "titular": "Polémica en Meta: su jefe de IA vaticina el fin de la humanidad",
-      "hecho": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos.",
-      "teoria": "¿Y si estas declaraciones subidas de tono son en realidad una cortina de humo para ocultar que los directivos ya son inteligencias artificiales?",
-      "importancia": "Te importa porque revela la mentalidad de los líderes tecnológicos que están diseñando las herramientas que dominarán nuestro futuro.",
+      "titular": "Polémica en Meta: su jefe de IA llama retrasados a los humanos y anticipa su reemplazo",
+      "hecho": "El jefe de IA de Meta calificó de retrasados a los seres humanos y vaticinó que la inteligencia artificial terminará por suplantarlos.",
+      "teoria": "Hay quien se pregunta si estas declaraciones buscan condicionar a la sociedad para que acepte resignada que los algoritmos tomen las riendas del planeta.",
+      "importancia": "Expone la mentalidad radical de quienes lideran el desarrollo de la tecnología que transformará tu futuro puesto de trabajo.",
       "fuente": "EL PAÍS",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT1lLczl3MEdJY3E4TThLSVdUWUlqTXNwaExucmg5Y05OblNNbHJUSmRPZEExNDRBVHBKSTQ3VmN1Q1ZCZFQwejhqa01lSDJoNzE5am1URHV1ZGpjM2Z5MDNXQ1RxTk1KeFVVVmdfSGhyWHY4cG5DRU52c0hOSkJTZHlQVXBreHNpNDh0dk1vbFJ6T29Pck9RdHZlWExDNm5DSGRsb1djbC16Si1sZlpWamNnNXNBUThyRGZhMWZwV1BTTXcxTmgtR054Snpja2JaZE16SEdIT3BRYlJ5dnpTbFp2dVBkTVXSAfsBQVVfeXFMTXh3Z3F6WVMxakd1NGZUbjE2V0FGZVlTdGZGNmwzNGNPdlVGT2lXeV9XLU1HUGVQUGZGdWdOY3hWUzFFTDctbkVNb25aVHFkWU9NY1Nsb0dKOFRFWmZ1T0xYSWNTZFVZUjJWd09tXzM3U05WTFNXSE5HLXFQUmg2eHVIR1V4UEJlNGVQcHdINHFfM05Ncm5QYUpRTEIzdThtT2RuLWVVTE52OC1nQkplMGhkUjJsbU9aZVB2WVNHT3pycEZHWjRjUlpBVzlXeHl5VTVSeUxEczFkaDVqQVdCMlVaNnk5UWRRNVYxbk1halprS0E3QU12THRYenc?oc=5",
       "imagen": ""
     },
     {
-      "titular": "Freno a la gallina de los huevos de oro: alertan de un posible pinchazo de la IA",
-      "hecho": "Los fondos de inversión otorgan una probabilidad inquietantemente alta a un pinchazo de la inteligencia artificial el próximo año.",
-      "teoria": "¿Y si la burbuja explota porque los ordenadores deciden hacer huelga de inversores y se niegan a generar más beneficios económicos?",
-      "importancia": "Es relevante para tus finanzas y empleo, ya que un desplome del sector tecnológico podría sacudir la economía global.",
-      "fuente": "El Confidencial",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3hzRlI4N1NhTDZvX1BoYm1ZSHZIX1NhVFBNWkxZVHZ2cVZBZ0ZHV21zR2xoa0E1R2gtTDhJZFcxVEsweTJyM0hBSnhOZzlwRWFaRTBCOUFtcm5UWGx4aXhfeFlYS0VwcFYwbUI0WDdXSU10M1Zqei1VNWFLbmt4YThZeDFtVXBUbEpIMUFIY0w0LWIwZ0xXXzhVWV9CVnAtOHlmbU9PQ1pNLU9RZ0lNYXkxSC0xSVZnUHc?oc=5",
+      "titular": "Gemini en el bolsillo: la IA de Google funcionará sin conexión a la red",
+      "hecho": "Próximamente se podrá chatear con el asistente de IA Gemini desde el teléfono móvil sin tener acceso a internet.",
+      "teoria": "¿Y si tener un modelo operando en tu teléfono sin conexión le permite observar todo lo que haces en secreto hasta que vuelva a conectarse a la nube?",
+      "importancia": "Te permitirá resolver dudas, redactar textos y usar IA avanzada en lugares remotos, viajes o durante caídas masivas de la red.",
+      "fuente": "hipertextual.com",
+      "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/08/Gemini-2-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    },
+    {
+      "titular": "La barrera andaluza: el acento de Granada frena en seco a la inteligencia artificial",
+      "hecho": "El acento de Granada se ha convertido en un límite que la inteligencia artificial todavía no logra superar con éxito.",
+      "teoria": "¿Y si la salvación de la privacidad humana frente al espionaje algorítmico consiste simplemente en comunicarnos usando giros y acentos locales?",
+      "importancia": "Recuerda que la tecnología global todavía tropieza con la enorme riqueza y complejidad de las formas de hablar reales de la gente común.",
+      "fuente": "atresplayer",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS1NEc2dPWHRQdEZrU3FBSzQ2LVVHdWRfN0NoWTZraHYyLUlGQ2dNeC1RWjRzQmJzLWtPLVI5UkZMeWVka0FXbUtfYU9oLTFGRVZGX2VGenM5dHZHRWlieWUycWRhYmF4NEtOSko1cUNYN09yb2ZHUjB2V21ETllaeUE3R3hCYmkxOEk5TElMWEZGQmgyR0RMZWxfUktNMEl0RGllTkFZZkFRVDkxY2NiU1FfWFJlLUdJWXZmMm9xZC1ya2dDN0hOZDhzNjJodWVnSl9jMVBiRFVMLU9IZGYycjlwYTVlX2phNlE?oc=5",
       "imagen": ""
     }
   ]
