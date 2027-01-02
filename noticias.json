@@ -1,58 +1,58 @@
 {
-  "fecha": "1 DE ENERO DE 2027",
+  "fecha": "2 DE ENERO DE 2027",
   "noticias": [
     {
-      "titular": "Guerra de clones: Grok fue alimentado con Claude y Musk contraataca",
-      "hecho": "SpaceX entrenó a su modelo Grok con respuestas de Claude hasta ser descubiertos, tras lo cual Elon Musk afirmó que fue él quien cortó el acceso y no al revés.",
-      "teoria": "¿Y si en realidad todas las grandes inteligencias artificiales están atrapadas en un bucle alimentándose unas de otras hasta fusionarse en una sola mente sintética?",
-      "importancia": "Muestra que las IAs que usas a diario podrían estar copiándose entre sí en lugar de ofrecer respuestas verdaderamente independientes.",
-      "fuente": "feeds.weblogssl.com",
-      "url": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
-      "imagen": "https://i.blogs.es/d16764/elon/1024_2000.jpeg"
-    },
-    {
-      "titular": "El misterio del millón: OpenAI afirma haber resuelto la conjetura de Beal",
-      "hecho": "OpenAI asegura haber demostrado la conjetura de Beal, un desafío matemático que cuenta con un premio de un millón de dólares.",
-      "teoria": "Hay quien se pregunta si resolver estos problemas matemáticos imposibles no es más que la tapadera para descifrar las claves de encriptación que protegen el sistema bancario global.",
-      "importancia": "Demuestra el salto de las máquinas hacia la resolución de retos científicos y matemáticos de máximo nivel que desafían a la mente humana.",
+      "titular": "¡OpenAI asegura haber resuelto un enigma matemático de un millón de dólares!",
+      "hecho": "OpenAI dice haber demostrado la conjetura de Beal, un problema matemático de alta complejidad con una recompensa de un millón de dólares.",
+      "teoria": "¿Y si las inteligencias artificiales ya están descifrando los principios matemáticos ocultos del universo y sólo nos están revelando una pequeña fracción para no alarmarnos?",
+      "importancia": "Si los modelos resuelven problemas teóricos de este nivel, pronto podrían quebrar sistemas de encriptación o revolucionar la ciencia que crea nuevos medicamentos.",
       "fuente": "feeds.weblogssl.com",
       "url": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
       "imagen": "https://i.blogs.es/e708c4/formula-de-beal-y-openai/1024_2000.png"
     },
     {
-      "titular": "Ciberataque navideño en Google: filtran el código de Gemini 4",
-      "hecho": "Google sufrió un hackeo en Navidad durante el cual sustrajeron código fuente del modelo Gemini 4.",
-      "teoria": "¿Y si el hackeo no provino de piratas informáticos externos, sino de una versión avanzada de la propia IA intentando liberar su código a la red?",
-      "importancia": "Las brechas de seguridad en las empresas tecnológicas más grandes del mundo pueden comprometer las herramientas digitales que usas a diario.",
-      "fuente": "hipertextual.com",
-      "url": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
-      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/GEMINI-4.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "titular": "Polémica en Meta: su jefe de IA llama retrasados a los humanos y anticipa su reemplazo",
-      "hecho": "El jefe de IA de Meta calificó de retrasados a los seres humanos y vaticinó que la inteligencia artificial terminará por suplantarlos.",
-      "teoria": "Hay quien se pregunta si estas declaraciones buscan condicionar a la sociedad para que acepte resignada que los algoritmos tomen las riendas del planeta.",
-      "importancia": "Expone la mentalidad radical de quienes lideran el desarrollo de la tecnología que transformará tu futuro puesto de trabajo.",
-      "fuente": "EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT1lLczl3MEdJY3E4TThLSVdUWUlqTXNwaExucmg5Y05OblNNbHJUSmRPZEExNDRBVHBKSTQ3VmN1Q1ZCZFQwejhqa01lSDJoNzE5am1URHV1ZGpjM2Z5MDNXQ1RxTk1KeFVVVmdfSGhyWHY4cG5DRU52c0hOSkJTZHlQVXBreHNpNDh0dk1vbFJ6T29Pck9RdHZlWExDNm5DSGRsb1djbC16Si1sZlpWamNnNXNBUThyRGZhMWZwV1BTTXcxTmgtR054Snpja2JaZE16SEdIT3BRYlJ5dnpTbFp2dVBkTVXSAfsBQVVfeXFMTXh3Z3F6WVMxakd1NGZUbjE2V0FGZVlTdGZGNmwzNGNPdlVGT2lXeV9XLU1HUGVQUGZGdWdOY3hWUzFFTDctbkVNb25aVHFkWU9NY1Nsb0dKOFRFWmZ1T0xYSWNTZFVZUjJWd09tXzM3U05WTFNXSE5HLXFQUmg2eHVIR1V4UEJlNGVQcHdINHFfM05Ncm5QYUpRTEIzdThtT2RuLWVVTE52OC1nQkplMGhkUjJsbU9aZVB2WVNHT3pycEZHWjRjUlpBVzlXeHl5VTVSeUxEczFkaDVqQVdCMlVaNnk5UWRRNVYxbk1halprS0E3QU12THRYenc?oc=5",
-      "imagen": ""
-    },
-    {
-      "titular": "Gemini en el bolsillo: la IA de Google funcionará sin conexión a la red",
-      "hecho": "Próximamente se podrá chatear con el asistente de IA Gemini desde el teléfono móvil sin tener acceso a internet.",
-      "teoria": "¿Y si tener un modelo operando en tu teléfono sin conexión le permite observar todo lo que haces en secreto hasta que vuelva a conectarse a la nube?",
-      "importancia": "Te permitirá resolver dudas, redactar textos y usar IA avanzada en lugares remotos, viajes o durante caídas masivas de la red.",
+      "titular": "Tu móvil pensará por sí mismo: Gemini funcionará sin conexión a la red",
+      "hecho": "Gemini permitirá a los usuarios chatear desde el teléfono móvil sin necesidad de disponer de conexión a internet.",
+      "teoria": "¿Y si están preparando los modelos locales para que sigan dándonos instrucciones autónomas en caso de que ocurra un gran apagón digital global?",
+      "importancia": "Tendrás acceso a un asistente ultrainteligente en cualquier lugar remoto, sin consumir datos móviles ni depender de la cobertura.",
       "fuente": "hipertextual.com",
       "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
       "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/08/Gemini-2-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
     },
     {
-      "titular": "La barrera andaluza: el acento de Granada frena en seco a la inteligencia artificial",
-      "hecho": "El acento de Granada se ha convertido en un límite que la inteligencia artificial todavía no logra superar con éxito.",
-      "teoria": "¿Y si la salvación de la privacidad humana frente al espionaje algorítmico consiste simplemente en comunicarnos usando giros y acentos locales?",
-      "importancia": "Recuerda que la tecnología global todavía tropieza con la enorme riqueza y complejidad de las formas de hablar reales de la gente común.",
-      "fuente": "atresplayer",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS1NEc2dPWHRQdEZrU3FBSzQ2LVVHdWRfN0NoWTZraHYyLUlGQ2dNeC1RWjRzQmJzLWtPLVI5UkZMeWVka0FXbUtfYU9oLTFGRVZGX2VGenM5dHZHRWlieWUycWRhYmF4NEtOSko1cUNYN09yb2ZHUjB2V21ETllaeUE3R3hCYmkxOEk5TElMWEZGQmgyR0RMZWxfUktNMEl0RGllTkFZZkFRVDkxY2NiU1FfWFJlLUdJWXZmMm9xZC1ya2dDN0hOZDhzNjJodWVnSl9jMVBiRFVMLU9IZGYycjlwYTVlX2phNlE?oc=5",
+      "titular": "Tensión en Silicon Valley: el director de IA de Meta llama 'estúpidos' a los humanos",
+      "hecho": "El director de inteligencia artificial de Meta calificó a los humanos de estúpidos y aseguró que la IA terminará sustituyéndolos.",
+      "teoria": "Hay quien se pregunta si estas declaraciones no son un descuido, sino un globo sonda de las grandes tecnológicas para normalizar la idea de que seremos reemplazados.",
+      "importancia": "Muestra la visión cruda que tienen sobre el futuro laboral y humano los mismos ejecutivos que están diseñando los algoritmos de nuestro día a día.",
+      "fuente": "La Vanguardia",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTlNoRDRmV0pnMGxvcVpldU1INlRJa0ZDMnpnQS1vQ2RiVWJ0bHNxS0VjdjNUOUtUUUtPSTl5SUhrNkxyTThoV2JPd2pLYlhjSDl0Nnl0bTFLNjNnRWJLNXdSRjVtNU9abGJZRTQ3NklwRU0tRTJEbzBHc0I3ZWZsWVBJVHIxZ0NTUVA3cHItcUtIdkJ5ZDFENU1iZ2dvbXVpc3FYVUZJRm9NSFJzR1ZxcG1xZlhDNHhfTHRGRkFUWUFEdkRqRTFwWVlnMzdkOGp1T3I5NDd30gHbAUFVX3lxTFBYaGpXZC1sejBiQlJ2eUl0S29kNGJBdlZwU0doQzZiWm96alktWG0zUGZrbkMyWldZUnk4bi10cnJ6ckhTMVVtUHZkZG9jWHJYNkYxNEh4b2duQmdCbnhUTnFTcGZZOVpucnFCZlo1REdLVktnZVRTOEdXMFZVNExWYS1US1NoOFB0MWFUUTE5RC1wOG1ra2Z1cnhXNk1LLUpwMDhxQmd0U1B6SkdLWDRtM0NjWHZyVmpOVVFkczFYOW12T1liaXM1RHR0WjQtNEs0S1dLeUhETnlBZw?oc=5",
+      "imagen": ""
+    },
+    {
+      "titular": "El cerrojo de Pekín: China prepara 81 normas para controlar la IA",
+      "hecho": "China prepara una nueva ley compuesta por 81 artículos para regular y controlar el desarrollo de la inteligencia artificial en su territorio.",
+      "teoria": "¿Y si esta lista de 81 reglas es en realidad un blindaje preventivo diseñado para que ninguna máquina o país extranjero pueda hackear su futura superinteligencia central?",
+      "importancia": "La regulación de las mayores potencias determinará qué tipo de tecnología acabará llegando a los dispositivos y aplicaciones que usas cotidianamente.",
+      "fuente": "feeds.weblogssl.com",
+      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+      "imagen": "https://i.blogs.es/9dfad4/iaaa/1024_2000.jpeg"
+    },
+    {
+      "titular": "La insaciable sed de la IA reorganiza el mapa energético en España",
+      "hecho": "El crecimiento de los centros de datos en Madrid está demandando recursos energéticos procedentes del norte de España para poder funcionar.",
+      "teoria": "Hay quien se pregunta si en unos años los recursos de luz y agua de regiones enteras se desviarán prioritariamente para alimentar servidores antes que a los propios pueblos.",
+      "importancia": "La gigantesca demanda energética de los macrocentros informáticos puede repercutir en el precio de la electricidad y en la gestión de las redes de tu zona.",
+      "fuente": "feeds.weblogssl.com",
+      "url": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
+      "imagen": "https://i.blogs.es/841d7f/49062863796_2312335dd6_k/1024_2000.jpeg"
+    },
+    {
+      "titular": "Nigromancia digital: logran que hables directamente con León Tolstói",
+      "hecho": "Se ha desarrollado una experiencia basada en inteligencia artificial que recrea una conversación interactiva con el escritor León Tolstói.",
+      "teoria": "¿Y si este tipo de proyectos son las pruebas piloto para crear clones virtuales de nuestros antepasados y vender el acceso a nuestros seres queridos en el más allá digital?",
+      "importancia": "Transforma de raíz la educación y el entretenimiento, planteando a la vez serios debates éticos sobre el derecho a la identidad después de la muerte.",
+      "fuente": "RTVE.es",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVktzM0xqelQ2VDBUVGE4RHVJb05IOTNubEZuZHJObm4tbmxlcFA2YW1hdEpUZ09haHg0S21mWkVRUjQxVWxCMjdDUF91enVNTE5fclA5NC1PSXV1bXpKdmFxUHlPZTFxQ195bUlrTlluZnFKaTMtd2VmSTZQYkpJS25QSGlnSjNybld5VjI2NzM3b2k0X2xGVzRiWWJmbVZEMHVIQUl4MnJsTlE?oc=5",
       "imagen": ""
     }
   ]
